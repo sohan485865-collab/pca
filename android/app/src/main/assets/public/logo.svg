@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="pcBg" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="pcGlow" x1="25" y1="20" x2="95" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#pcBg)"/>
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#pcGlow)"/>
+  <rect x="11" y="11" width="98" height="98" rx="23" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2"/>
+  <rect x="48" y="25" width="24" height="70" rx="8" fill="#ffffff"/>
+  <rect x="25" y="48" width="70" height="24" rx="8" fill="#ffffff"/>
+  <g transform="rotate(-38 60 60)">
+    <rect x="44" y="51" width="32" height="18" rx="9" fill="#0f766e"/>
+    <path d="M60 51H67C71.9706 51 76 55.0294 76 60C76 64.9706 71.9706 69 67 69H60V51Z" fill="#2dd4bf"/>
+    <rect x="48" y="54" width="9" height="3.5" rx="1.75" fill="#ffffff" fill-opacity="0.55"/>
+  </g>
+</svg>
